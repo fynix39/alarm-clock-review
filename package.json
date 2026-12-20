@@ -1,0 +1,1 @@
+{"description":"One-line alarm clock review for the make.fun Funniest One-Line Alarm Clock Review bounty.","license":"MIT","name":"alarm-clock-review","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
